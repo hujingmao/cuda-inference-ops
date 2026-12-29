@@ -3,6 +3,7 @@ project(cuda_inference_ops LANGUAGES CXX CUDA)
 
 add_library(cuda_inference_ops SHARED
     src/residual_add.cu
+    src/rmsnorm.cu
 )
 
 set_target_properties(cuda_inference_ops PROPERTIES
